@@ -26,4 +26,4 @@ ylabel('$\dot{\hat{W}}_{nn}$','Interpreter','latex','FontSize',36);
 xlabel('$\mathrm{Time~(s)}$','Interpreter','latex','FontSize',36);
 hold off;
 
-print(gcf,'/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/NN_Weights_And_Derivatives.eps','-depsc','-r300');
+print(gcf,'/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/NN_Weights_And_Derivatives.eps','-depsc','-r300');

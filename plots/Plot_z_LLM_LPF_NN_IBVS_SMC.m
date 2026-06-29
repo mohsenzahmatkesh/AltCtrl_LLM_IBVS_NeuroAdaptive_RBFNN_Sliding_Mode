@@ -60,15 +60,15 @@ for i = 1:length(fileList)
 end
 
 grid on;
-xlabel('$\mathrm{Time~(s)}$','Interpreter','latex','FontSize',38);
-ylabel('$\mathrm{z~(m)}$','Interpreter','latex','FontSize',38);
-set(gca,'TickLabelInterpreter','latex','FontSize',38);
+xlabel('$\mathrm{Time~(s)}$','Interpreter','latex','FontSize',36);
+ylabel('$\mathrm{z~(m)}$','Interpreter','latex','FontSize',36);
+set(gca,'TickLabelInterpreter','latex','FontSize',36);
 
 legend(h, legend_labels, ...
     'Interpreter','latex', ...
-    'FontSize',24, ...
+    'FontSize',26, ...
     'Location','northwest');
 
 hold off;
 
-print(gcf,'/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/Z_Comparison_All_Z.eps','-depsc','-r300');
+print(gcf,'/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/Z_Comparison_All_Z.eps','-depsc','-r300');

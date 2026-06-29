@@ -1,6 +1,6 @@
 close all;
 figure;
-set(gcf,'Position',[100,100,1500,900]);
+set(gcf, 'Position', [100, 100, 1500, 1100]);
 t = tiledlayout(3,2,'TileSpacing','compact','Padding','compact');
 
 f1 = 'NN_LPF_Kp_15_Kd_7.5_Kq_0.8_z_2.mat';
@@ -32,19 +32,20 @@ for row = 1:3
         end
 
         grid on;
-        ylabel(y_labels{row},'Interpreter','latex','FontSize',24);
-        set(gca,'TickLabelInterpreter','latex','FontSize',24);
+        set(gca,'TickLabelInterpreter','latex','FontSize',36);
+        ylabel(y_labels{row},'Interpreter','latex','FontSize',36);
+        
 
         if row == 3
-            xlabel('$\mathrm{Time~(s)}$','Interpreter','latex','FontSize',24);
+            xlabel('$\mathrm{Time~(s)}$','Interpreter','latex','FontSize',36);
         end
 
         hold off;
     end
 end
 
-lgd = legend([h1 h2 h3 h4],{'OBS$-$RBFNN$-$IBVS$-$SMC','RBFNN$-$IBVS$-$SMC','OBS$-$IBVS$-$SMC','IBVS$-$SMC'},'Orientation','horizontal','Interpreter','latex','FontSize',22,'Box','off','NumColumns',2);
+lgd = legend([h1 h2 h3 h4],{'OBS$-$RBFNN$-$IBVS$-$SMC','RBFNN$-$IBVS$-$SMC','OBS$-$IBVS$-$SMC','IBVS$-$SMC'},'Orientation','horizontal','Interpreter','latex','FontSize',34,'Box','off','NumColumns',2);
 lgd.Layout.Tile = 'north';
 
-outname = '/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/PhiThetaPsi_Control_Comparison.eps';
+outname = '/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/PhiThetaPsi_Control_Comparison.eps';
 print(gcf,outname,'-depsc','-r300');

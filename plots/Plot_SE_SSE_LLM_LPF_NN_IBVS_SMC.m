@@ -55,7 +55,7 @@ hold off;
 lgd = legend(h,legend_labels,'Orientation','vertical','Interpreter','latex','FontSize',34,'Box','off','NumColumns',2);
 lgd.Layout.Tile = 'north';
 
-print(gcf,'/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/SE_SSE_Gain_Comparison.eps','-depsc','-r300');
+print(gcf,'/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/SE_SSE_Gain_Comparison.eps','-depsc','-r300');
 
 figure;
 set(gcf,'Position',[100,100,1500,1100]);
@@ -69,12 +69,12 @@ end
 grid on;
 ylabel('$\mathrm{SE}$','Interpreter','latex','FontSize',36);
 % xlabel('$\mathrm{Time~(s)}$','Interpreter','latex','FontSize',36);
-set(gca,'TickLabelInterpreter','latex','FontSize',28);
+set(gca,'TickLabelInterpreter','latex','FontSize',36);
 
 xlim([0.04 0.085]);
 ylim([31.5 32.6]);
 
-print(gcf,'/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/SE_Zoom_Gain_Comparison.eps','-depsc','-r300');
+print(gcf,'/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/SE_Zoom_Gain_Comparison.eps','-depsc','-r300');
 
 figMain = figure(1);
 figZoom = figure(2);
@@ -87,4 +87,4 @@ set(axInset,'Units','normalized','Position',[0.6,0.6,0.35,0.22],'FontSize',36);
 
 box(axInset,'on');
 
-print(figMain,'/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/SE_SSE_Merged.eps','-depsc','-r300');
+print(figMain,'/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/SE_SSE_Merged.eps','-depsc','-r300');

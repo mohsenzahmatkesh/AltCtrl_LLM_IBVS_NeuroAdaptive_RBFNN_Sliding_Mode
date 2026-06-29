@@ -72,4 +72,4 @@ lgd = legend(h, legend_labels, ...
     'NumColumns',2);
 lgd.Layout.Tile = 'north';
 
-print(gcf,'/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/SE_SSE_Comparison_All_Z.eps','-depsc','-r300');
+print(gcf,'/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/SE_SSE_Comparison_All_Z.eps','-depsc','-r300');

@@ -76,8 +76,8 @@ end
 legend_labels = {'$x_{1,e}$', '$x_{2,e}$', '$x_{3,e}$', '$x_{4,e}$', ...
                  '$y_{1,e}$', '$y_{2,e}$', '$y_{3,e}$', '$y_{4,e}$'};
 lgd = legend(h, legend_labels, 'Orientation', 'horizontal', ...
-    'Interpreter', 'latex', 'FontSize', 34, 'Box', 'off', 'NumColumns', 4);
+    'Interpreter', 'latex', 'FontSize', 36, 'Box', 'off', 'NumColumns', 4);
 lgd.Layout.Tile = 'north';
 
-outname = '/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/Image_Error_Comparison.eps';
+outname = '/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/Image_Error_Comparison.eps';
 print(gcf, outname, '-depsc', '-r300');

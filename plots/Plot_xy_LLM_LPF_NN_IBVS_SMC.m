@@ -1,6 +1,6 @@
 close all;
 figure;
-set(gcf,'Position',[100,100,1500,1100]);
+set(gcf,'Position',[100,100,1500,1600]);
 t = tiledlayout(4,2,'TileSpacing','compact','Padding','compact');
 
 fileGroups = {
@@ -91,13 +91,13 @@ for r = 1:4
         end
 
         grid on
-        ylabel(ylabels{c},'Interpreter','latex','FontSize',24)
-        set(gca,'TickLabelInterpreter','latex','FontSize',24)
+        ylabel(ylabels{c},'Interpreter','latex','FontSize',36)
+        set(gca,'TickLabelInterpreter','latex','FontSize',36)
         title(sprintf('$z_d=%g~(\\mathrm{m})$', titles_z(r)), ...
-            'Interpreter','latex','FontSize',24)
+            'Interpreter','latex','FontSize',36)
 
         if r == 4
-            xlabel('$\mathrm{Time~(s)}$','Interpreter','latex','FontSize',24)
+            xlabel('$\mathrm{Time~(s)}$','Interpreter','latex','FontSize',36)
         end
 
         hold off
@@ -107,9 +107,9 @@ end
 lgd = legend(legendHandles,legendTexts, ...
     'Orientation','horizontal', ...
     'Interpreter','latex', ...
-    'FontSize',22, ...
+    'FontSize',28, ...
     'Box','off', ...
     'NumColumns',2);
 lgd.Layout.Tile = 'north';
 
-print(gcf,'/home/mohsen/AltitudeCtrl_IBVS_Neuro_Sliding_Mode/plots/XY_Comparison_All_Z.eps','-depsc','-r300');
+print(gcf,'/home/mohsen/AltCtrl_LLM_IBVS_NeuroAdaptive_RBFNN_Sliding_Mode/plots/XY_Comparison_All_Z.eps','-depsc','-r300');
